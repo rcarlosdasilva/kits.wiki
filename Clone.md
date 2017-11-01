@@ -1,5 +1,5 @@
 # 克隆
-建议使用三方lib - [cloning](https://github.com/kostaskougios/cloning)
+建议使用三方lib - [cloning](https://github.com/kostaskougios/cloning) by [Kostas Kougios](https://github.com/kostaskougios)
 
 ### 使用
     @Autowired
